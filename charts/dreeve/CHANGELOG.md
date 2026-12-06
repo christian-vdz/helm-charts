@@ -1,3 +1,9 @@
+## 1.3.6 (2026-12-06)
+
+### 🩹 Fixes
+
+- bump to v5.9.4 ([33e7176](https://github.com/christian-vdz/helm-charts/commit/33e7176))
+
 ## 1.3.5 (2026-11-30)
 
 ### 🩹 Fixes
