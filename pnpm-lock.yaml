@@ -13,7 +13,7 @@ importers:
         version: 2.6.11
       '@nx-extensions/helm':
         specifier: ^2.0.0
-        version: 2.0.0(@nx/devkit@24.1.1(nx@24.1.1))(nx@24.1.1)
+        version: 2.0.1(nx@24.1.1)
       '@nx/js':
         specifier: 24.1.1
         version: 24.1.1(@babel/traverse@7.29.12(supports-color@7.2.0))(nx@24.1.1)(supports-color@7.2.0)
@@ -684,16 +684,13 @@ packages:
   '@napi-rs/wasm-runtime@0.2.4':
     resolution: {integrity: sha512-9zESzOO5aDByvhIAsOy9TbpZ0Ur2AJbUI7UT73kcUTS2mxAMHOBaa1st/jAymNoCtvrit99kkzT1FZuXVcgfIQ==}
 
-  '@nx-extensions/core@2.0.0':
-    resolution: {integrity: sha512-Mzu/2BPXDM+D5apSRt65Ri9ICTCBFjWw73YOtyTsJGRAHdAviiykjrXUc15EmyOBTkP7tHp9FiYYyjv2RbfJVw==}
+  '@nx-extensions/core@2.0.1':
+    resolution: {integrity: sha512-hxEA9Dp0GMPDj1CM4i5cDZahNBTGwe8Zl3fIfEIH+X3jq5jwgkccuKN5SJ1jG+llKzHaP4NUTHVnYBV5kq4Tkg==}
     peerDependencies:
       '@nx/devkit': '>=23 <25'
 
-  '@nx-extensions/helm@2.0.0':
-    resolution: {integrity: sha512-pxbQTIrjk2oAmxDxUkZzfbbAP59oyG13m7xPbIWVw+Qj3CFL6GlRAgezcOgpp4l8/9j9xVC7Z9LvmUbIeBYpbw==}
-    peerDependencies:
-      '@nx/devkit': '>=23 <25'
-      nx: '>=23 <25'
+  '@nx-extensions/helm@2.0.1':
+    resolution: {integrity: sha512-R+ev8sulpqKQ/jPMtUh1QflronZr2mBSkIl+U+U/Ywogzz5Ick5MmWojQtMQKgDMllGbBYhETrHDoLFgAnirNA==}
 
   '@nx/devkit@24.1.1':
     resolution: {integrity: sha512-tjCi/nz6ehYAq826lzwUYCLwJh7pCJXWtUr/RpVMsnmtauqDLoO7tTyXA13UXnyjwA4I6B8TjGs0g4hhAGHHhQ==}
@@ -2186,19 +2183,20 @@ snapshots:
       '@emnapi/runtime': 1.4.5
       '@tybys/wasm-util': 0.9.0
 
-  '@nx-extensions/core@2.0.0(@nx/devkit@24.1.1(nx@24.1.1))':
+  '@nx-extensions/core@2.0.1(@nx/devkit@24.1.1(nx@24.1.1))':
     dependencies:
       '@nx/devkit': 24.1.1(nx@24.1.1)
       tslib: 2.9.1
 
-  '@nx-extensions/helm@2.0.0(@nx/devkit@24.1.1(nx@24.1.1))(nx@24.1.1)':
+  '@nx-extensions/helm@2.0.1(nx@24.1.1)':
     dependencies:
-      '@nx-extensions/core': 2.0.0(@nx/devkit@24.1.1(nx@24.1.1))
+      '@nx-extensions/core': 2.0.1(@nx/devkit@24.1.1(nx@24.1.1))
       '@nx/devkit': 24.1.1(nx@24.1.1)
       enquirer: 2.4.1
-      nx: 24.1.1
       tslib: 2.9.1
       yaml: 2.9.1
+    transitivePeerDependencies:
+      - nx
 
   '@nx/devkit@24.1.1(nx@24.1.1)':
     dependencies:
