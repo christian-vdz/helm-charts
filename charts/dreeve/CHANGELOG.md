@@ -1,3 +1,9 @@
+## 1.3.10 (2026-12-27)
+
+### 🩹 Fixes
+
+- bump to v5.9.8 ([cca8aec](https://github.com/christian-vdz/helm-charts/commit/cca8aec))
+
 ## 1.3.9 (2026-12-20)
 
 ### 🩹 Fixes
