@@ -39,6 +39,9 @@ spec:
             - name: {{ include "app.fullname" . }}-claim0
               mountPath: /var/www/build
               subPath: build
+            - name: {{ include "app.fullname" . }}-claim0
+              mountPath: /var/www/backups
+              subPath: backups
           env:
             - name: APP_URL
               value: {{ .Values.appUrl }}
@@ -92,6 +95,9 @@ spec:
             - name: {{ include "app.fullname" . }}-claim0
               mountPath: /var/www/build
               subPath: build
+            - name: {{ include "app.fullname" . }}-claim0
+              mountPath: /var/www/backups
+              subPath: backups
           env:
             - name: APP_URL
               value: {{ .Values.appUrl }}
