@@ -1,3 +1,9 @@
+## 1.4.0 (2027-01-01)
+
+### 🚀 Features
+
+- mount backup folder ([1f38eff](https://github.com/christian-vdz/helm-charts/commit/1f38eff))
+
 ## 1.3.11 (2026-12-30)
 
 ### 🩹 Fixes
